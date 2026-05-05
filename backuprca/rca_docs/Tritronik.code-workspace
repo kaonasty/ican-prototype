@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "C:/Users/tritr/Documents/Tritronik"
+		},
+		{
+			"path": "../../.."
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}

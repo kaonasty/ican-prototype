@@ -1,0 +1,5 @@
+node_id,node_type,location,capacity_sessions,current_load_pct,status,linked_apns
+GGSN-JKT-01,GGSN,Jakarta DC-1,5000,72,active,"APN_ALPHA,APN_GAMMA"
+GGSN-JKT-02,GGSN,Jakarta DC-2,5000,45,active,"APN_BETA,APN_DELTA"
+GGSN-BDG-01,GGSN,Bandung DC-1,3000,61,active,"APN_BETA,APN_EPSILON"
+GGSN-SBY-01,GGSN,Surabaya DC-1,4000,38,active,"APN_GAMMA,APN_ALPHA"

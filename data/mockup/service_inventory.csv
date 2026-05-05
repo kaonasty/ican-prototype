@@ -1,0 +1,6 @@
+apn_id,customer,sla_tier,throughput_sla_mbps,drop_sla_pct,latency_sla_ms,uptime_sla_pct,csm_contact
+APN_ALPHA,Customer_A,Gold,600,1.5,80,99.9,csm_alpha@noc.internal
+APN_BETA,Customer_B,Silver,300,2.0,100,99.5,csm_beta@noc.internal
+APN_GAMMA,Customer_C,Gold,800,1.0,60,99.9,csm_gamma@noc.internal
+APN_DELTA,Customer_D,Bronze,100,3.0,150,99.0,csm_delta@noc.internal
+APN_EPSILON,Customer_E,Silver,400,2.0,80,99.5,csm_epsilon@noc.internal
